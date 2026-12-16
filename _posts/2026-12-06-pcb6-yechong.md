@@ -4,6 +4,8 @@ date: 2026-12-06 11:30:00 +0800
 categories: [CTF]
 tags: [鹏城杯, MISC, 协议分析, CMAC, 工控安全]
 ---
+{% raw %}
+
 
 三样东西：一整晚的抓包、半页 PLT 协议手册、一次入网握手的 session.json。要交的是维护帧的 CMAC。
 
@@ -143,3 +145,5 @@ flag{c1fa2c7b-92b3-18d0-77a3-f2b4744aca5b}
 ## 结果总结
 
 PSK 从工厂调试帧明文泄露 → HKDF 派生 K → 用录制的 AUTH 双向互证 K 和 CMAC 写法 → 算功率参数、造维护帧、链式 CMAC 打 accept + 本帧。全程三个关键数字都不能错：CRC 初值 0xFFFF、counter 0x2a40、维护帧 seq 0x2a41。拿到 flag：`flag{c1fa2c7b-92b3-18d0-77a3-f2b4744aca5b}`。
+
+{% endraw %}

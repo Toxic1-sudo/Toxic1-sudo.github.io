@@ -4,6 +4,8 @@ date: 2026-12-10 14:31:43 +0800
 categories: [CTF]
 tags: [代码审计, Java, 路径穿越, 逻辑漏洞, 任意文件下载, md5, 强网杯]
 ---
+{% raw %}
+
 
 一道不靠 payload 打点、纯考代码审计定位能力的安全开发题。规则很特别：要找出源码里的漏洞代码，取「包含漏洞代码最近的一对大括号」的起止行号，按 md5(文件名(起始行-结束行)) 大写算 flag，多文件还要分别算 md5 排序拼接再 md5。审计 AttachmentController.java 的 downloadAttachment 方法抓到两个洞：一是第 18 行 if (StringUtils.isEmpty(fileName)) 把本意「非空才下载」的逻辑写反了，fileName 为空反而进入下载分支，攻击者不给 affixalName 就能绕过校验；二是第 20 行 String downPath = path + "/" + reportCheckFileId + "/" + fileName 直接拼接外部可控的 uuid 参数，没有任何 ../ 过滤或路径规范化，造成路径穿越 + 任意文件下载。确定大括号范围时，从漏洞输入源（第 16 行方法签名）到逻辑判断（第 18 行）再到敏感操作（第 20-21 行），最小的成对大括号就是方法体 16-25 行，于是明文是 AttachmentController.java(16-25)。文章给出源码逐行标注、大括号行号的判定依据、以及自动算 md5 大写拼 flag 的 Python EXP，最后配一张截图。考点总结也很清楚：控制流反转（漏写 !）和目录遍历（直接拼外部参数）两类安全开发通病，适合当 Java 代码审计的定位练习。
 题目描述
@@ -57,3 +59,5 @@ if __name__ == "__main__":
 - 逻辑安全（控制流反转）：开发中由于疏忽将 `!StringUtils.isEmpty` 写成 `StringUtils.isEmpty`，导致了控制流与预期相反，使得攻击者可以利用空参数绕过正常逻辑。
 - 目录遍历与任意文件下载漏洞（Path Traversal）：在实现文件下载功能时，直接拼接了外部可控的参数（`uuid`）作为文件路径，且未对路径穿越字符（如 `..`）进行有效的安全过滤或规范化路径校验，导致系统内的敏感文件面临被任意读取和下载的风险。
 ![image-20261123101634-oj4ju1p](https://toxic1-sudo.github.io/assets/posts/guangdongqiangwangbei2021-safe-coding-audit/image-20261123101634-oj4ju1p.png)
+
+{% endraw %}

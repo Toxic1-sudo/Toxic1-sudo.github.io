@@ -4,6 +4,8 @@ date: 2026-12-10 14:31:00 +0800
 categories: [CTF]
 tags: [SSTI, Jinja2, 文件上传, Flask, 文件名注入, waitress, SEETF]
 ---
+{% raw %}
+
 
 一道“洞不在上传、在文件名进了模板引擎”的 Flask 题：扩展名合法就保存，否则把 file.filename 拼进提示语再 render_template_string。照抄 WP 的 payload 却全程 500，对照实验定位到两个 WP 没写的坑——文件名必须带一个非白名单扩展名（.txt），否则 get_fileext 崩或被 .png 白名单直接保存，都到不了模板渲染；curl -F 会把逗号当分隔符截断 get_data(0,flag.txt)，必须手写 multipart body。最终用 {%print([].__class__.__base__.__subclasses__()[99].get_data(0,flag.txt))%}.txt 读 flag，附已验证跑通的 Python 脚本（回显即 flag）：NSSCTF{54b58880-8c95-4130-9690-42af88d5f8e3}。后段拆解这条链为何成立：黑名单堵了 {{ }}、|、globals 却漏了 print 和 __class__ 链，第 99 号类稳定是 FileLoader，get_data 第一个参数其实是 cls。
 ![image-20261102205359-i8ynjrg](https://toxic1-sudo.github.io/assets/posts/seetf2023-file-uploader-ssti/image-20261102205359-i8ynjrg.png)
@@ -58,3 +60,5 @@ b'NSSCTF{54b58880-8c95-4130-9690-42af88d5f8e3}\n'.txt is not valid because it is
 4. 第 99 号类：`[].__class__.__base__.__subclasses__()[99]` = `_frozen_importlib_external.FileLoader`。WP 里是写脚本从 0 到 99 爆破出来的，环境固定所以索引稳定（我这边实测也是 99，同一个镜像）。
 5.  get_data(0,'flag.txt')  为什么能读：`FileLoader.get_data` 是个 classmethod，第一个参数是 `cls`（这里随便填 `0`），第二个才是路径。传相对路径 `flag.txt`，相对的是进程 CWD，也就是 app 所在目录——flag 就放在那。
 6. 引号内容会二次校验：`re.findall(r"['\"](.*?)['\"]", template)` 把每对引号里的东西抓出来，要求匹配 `^[a-zA-Z0-9 \/\.\-]+$`，且不能命中 l2 那 400 多个命令名（`cat`、`file`、`bash`…）。`'flag.txt'` 纯字母加点，正好合规；写成 `'./flag.txt'` 也能过（斜杠在允许集里）。
+
+{% endraw %}

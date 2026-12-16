@@ -4,6 +4,8 @@ date: 2026-12-10 14:31:00 +0800
 categories: [CTF]
 tags: [Flask, session伪造, flask-unsign, SECRET_KEY, Werkzeug, LitCTF]
 ---
+{% raw %}
+
 
 经典的 Flask 客户端 session 伪造题。页面“输入名字→回显”，先排除 SSTI（{{7*7}} 原样输出，说明只是字符串拼接），再抓住 Set-Cookie：session 第一段 base64 解出就是明文 JSON {"name":"test"}——能看到、能改，但 HMAC 签名对不上服务端就拒绝。/hello 自己把 admin 拦了，服务端永远不会签出 name=admin，只能自己伪造。爆破（flask-unsign + 5.6 万词字典）没出，最终按原题公开 WP 盲猜密钥就是 LitCTF。用 flask-unsign --sign --cookie {"name":"admin"} --secret LitCTF 重新签名，带伪造 cookie 打 /flag 拿到 NSSCTF{9e45caf2-04d2-443b-974a-243858c8f4e0}。附完整命令、session 结构与防御启示（高熵 SECRET_KEY、权限放服务端、Secure/HttpOnly/SameSite）。
 ![image-20260802204916-hfcwfn6](https://toxic1-sudo.github.io/assets/posts/litctf2023-flask-session-forgery/image-20260802204916-hfcwfn6.png)
@@ -59,3 +61,5 @@ curl "http://node4.anna.nssctf.cn:29056/flag" \
 - 敏感权限（是否 admin）应放服务端（数据库/Redis），而不是靠客户端 cookie 自证；
 - 即便用 session，也要配合 `SESSION_COOKIE_SECURE`、`HttpOnly`、`SameSite` 等。
 临时脚本已清理，这道题的套路（Flask session 伪造 + 密钥 `LitCTF`）已记进工作记忆，下次同类 NSSCTF 题可以直接复用。
+
+{% endraw %}

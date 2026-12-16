@@ -4,6 +4,8 @@ date: 2026-12-14 09:47:48 +0800
 categories: [CTF]
 tags: [PHP反序列化, 引用绕过, __wakeup, __destruct, eval, R:2, UUCTF]
 ---
+{% raw %}
+
 
 一道把 PHP 引用（&）用到极致的反序列化题，三个坑一个比一个隐蔽。源码里 test 类只有 __destruct 一个执行点 eval($this->a)，但 __wakeup 会先把 $a 清成空，而且正则 /test":3/i 强制属性数必须是 3——经典的 CVE-2016-7124「改属性数跳过 __wakeup」这条路被彻底堵死。正解是引用：让 $a 和 $b 共享同一块内存（序列化里写 R:2 引用第 2 个值），$c 放恶意代码。这样 __wakeup 清 $a 时 $b 一起变空（无害），但紧接着 __destruct 里的 $this->b=$this->c 会把 $c 的值写进共享内存，$a 跟着「复活」，eval 执行的其实是 $c 里的代码。文章按五步拆透：为什么经典绕过失效、引用方向为什么必须是 a 有值 b 引用它（写反会 forward reference 直接 false）、序列化里 R:2 的编号怎么数、本机 PHP 5.6 跑 serialize() 验证格式的技巧、以及 s:N 长度手算错一位整条 payload 就废的坑（最终脚本用 len() 自动算）。system 只回传 stdout，报错在 stderr 被吞，所以先 ls / 发现 flag 文件被混淆成 /fffffffffflagafag，最后 curl 打过去拿 NSSCTF{This_iS_SO_SO_SO_EASY}。下次遇到 __wakeup + eval 组合，第一反应该是引用，而不是只想着 CVE。
 ```
@@ -114,3 +116,5 @@ def run(cmd):
 if __name__ == "__main__":
     print("[result]", run(sys.argv[1] if len(sys.argv) > 1 else "cat /fffffffffflagafag"))
 ```
+
+{% endraw %}

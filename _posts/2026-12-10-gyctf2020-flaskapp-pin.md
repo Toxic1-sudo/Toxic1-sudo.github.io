@@ -4,6 +4,8 @@ date: 2026-12-10 14:39:00 +0800
 categories: [CTF]
 tags: [SSTI, Flask, PIN码, Werkzeug, 调试控制台, GYCTF]
 ---
+{% raw %}
+
 
 页面有 base64 加/解密，输入 {{7*7}} 被解密成 14，确认存在 SSTI 且有黑名单。用 get_flashed_messages.__globals__["__builtins__"]["open"] 读 /app/app.py 拿到黑名单（没过滤 open），再依次读 /etc/passwd（用户名 flaskweb）、/sys/class/net/eth0/address（MAC）、/etc/machine-id，本地按 Werkzeug 的 PIN 算法算出 228-584-155，进调试控制台 os.popen("ls -la /") 找到 flag 文件后读出。附 PIN 计算脚本和 MAC 十六进制转十进制的踩坑说明，全程 14 张配图。
 ![image-20261126122118-jvgfuph](https://toxic1-sudo.github.io/assets/posts/gyctf2020-flaskapp-pin/image-20261126122118-jvgfuph.png)
@@ -126,3 +128,5 @@ print(__import__("os").popen("ls -la /").read())
 ```
 print(open("/this_is_the_flag.txt").read())
 ```
+
+{% endraw %}

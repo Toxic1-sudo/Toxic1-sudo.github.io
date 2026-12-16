@@ -4,6 +4,8 @@ date: 2026-12-10 14:31:00 +0800
 categories: [CTF]
 tags: [SSTI, Flask, session伪造, 沙箱逃逸, Jinja2, 时钟偏移, NSSCTF]
 ---
+{% raw %}
+
 
 一道把三个坑叠在一起的 Flask SSTI 题：源码里 secret_key 直接写明是 NSS，但自签 session 一直返回 None。真正的卡点是 itsdangerous 不接受未来时间戳——本机时钟比靶机快 2 秒，签出来的 cookie 直接被拒。解法是先 GET / 抓服务端下发的 cookie 复用它的时间戳，再伪造 {'user':'hacker'} 过门禁；随后在 URL 用 ?answer=hack_you 开开关、POST 的 cmd 里注入 SSTI，用 lipsum|escape|batch 造下划线绕过黑名单，最后把 cat /flag 写进 /app/static/flag.html 盲注外带。附 solve_hack_the_world.py 一条命令出 flag：NSSCTF{9508b585-9636-49af-878e-c4f41c37e249}。
 ![image-20260930141755-apmd6un](https://toxic1-sudo.github.io/assets/posts/nssround30-hack-the-world-ssti/image-20260930141755-apmd6un.png)
@@ -250,3 +252,5 @@ def hack():
     </html>
     ''', css_url=css_url,js_url=js_url)
 ```
+
+{% endraw %}
