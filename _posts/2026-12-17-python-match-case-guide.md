@@ -1,7 +1,7 @@
 ---
 title: "Python 模式匹配 match/case 零基础教程：从 if 过渡 / 通配符 / 守卫 / 复杂匹配"
 date: 2026-12-17 19:18:00 +0800
-categories: [Web]
+categories: [学习资料]
 tags: [Python, 模式匹配, match, case, 零基础, 学习资料, Python3.10]
 ---
 

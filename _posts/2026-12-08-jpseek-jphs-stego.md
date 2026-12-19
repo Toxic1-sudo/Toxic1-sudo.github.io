@@ -1,7 +1,7 @@
 ---
 title: "jpseek（JPHide & JPSeek）隐写速查：参数、密码交互、报错对照与版本坑"
 date: 2026-12-08 21:01:00 +0800
-categories: [MISC]
+categories: [工具速查]
 tags: [JPHS, jphide, jpseek, JPEG隐写, 工具速查]
 ---
 

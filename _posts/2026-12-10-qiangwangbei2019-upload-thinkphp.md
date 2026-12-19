@@ -1,7 +1,7 @@
 ---
 title: "[强网杯 2019] upload：ThinkPHP 5.1.35 反序列化 getshell 六步复现"
 date: 2026-12-10 14:31:00 +0800
-categories: [CTF]
+categories: [CTF竞赛]
 tags: [文件上传, ThinkPHP, 反序列化, session伪造, getshell, 强网杯]
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Sqlmap 命令速查：从指定目标到数据导出的完整参数表"
 date: 2026-11-30 21:17:00 +0800
-categories: [Web]
+categories: [工具速查]
 tags: [SQL注入, sqlmap, 工具速查, 知识点]
 ---
 

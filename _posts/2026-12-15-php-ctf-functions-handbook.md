@@ -1,7 +1,7 @@
 ---
 title: "PHP CTF 常用函数速查手册：线下赛没网时，这本就是你的 php.net"
 date: 2026-12-15 09:40:00 +0800
-categories: [Web]
+categories: [工具速查]
 tags: [PHP, 速查手册, 命令执行, 代码执行, 伪协议, 反序列化, 无字母数字, CTF]
 ---
 

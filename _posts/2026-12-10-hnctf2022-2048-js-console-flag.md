@@ -1,7 +1,7 @@
 ---
 title: "[HNCTF 2022 Week1] 2048：读前端源码，把 flag 藏在控制台弹窗里"
 date: 2026-12-10 20:00:00 +0800
-categories: [CTF]
+categories: [CTF竞赛]
 tags: [CTF, 前端, JavaScript, 源码审计, 控制台, 2048, HNCTF]
 ---
 

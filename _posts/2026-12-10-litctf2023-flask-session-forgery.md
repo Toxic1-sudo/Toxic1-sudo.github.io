@@ -1,7 +1,7 @@
 ---
 title: "[LitCTF 2023] Flag 点击就送：Flask session 伪造拿 admin"
 date: 2026-12-10 14:31:00 +0800
-categories: [CTF]
+categories: [CTF竞赛]
 tags: [Flask, session伪造, flask-unsign, SECRET_KEY, Werkzeug, LitCTF]
 ---
 {% raw %}

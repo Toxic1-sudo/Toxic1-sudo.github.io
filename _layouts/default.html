@@ -50,6 +50,8 @@
     </div>
   </aside>
 
+  <div class="side-resizer" id="side-resizer" title="拖动调整宽度；双击复位"></div>
+
   <main class="content">
     <div class="content-inner">
       {{ content }}
@@ -78,6 +80,38 @@
       group.style.display = shown ? '' : 'none';
       group.setAttribute('open', '');
     }
+  });
+})();
+
+(function () {
+  var bar = document.getElementById('side-resizer');
+  if (!bar) return;
+  var root = document.documentElement;
+  var KEY = 'blog-side-w';
+  var saved = parseInt(localStorage.getItem(KEY), 10);
+  if (saved >= 200 && saved <= 560) root.style.setProperty('--side-w', saved + 'px');
+
+  bar.addEventListener('mousedown', function (e) {
+    e.preventDefault();
+    bar.classList.add('dragging');
+    document.body.classList.add('resizing');
+    function move(ev) {
+      var w = Math.max(200, Math.min(560, ev.clientX));
+      root.style.setProperty('--side-w', w + 'px');
+    }
+    function up() {
+      document.removeEventListener('mousemove', move);
+      document.removeEventListener('mouseup', up);
+      bar.classList.remove('dragging');
+      document.body.classList.remove('resizing');
+      localStorage.setItem(KEY, root.style.getPropertyValue('--side-w'));
+    }
+    document.addEventListener('mousemove', move);
+    document.addEventListener('mouseup', up);
+  });
+  bar.addEventListener('dblclick', function () {
+    root.style.setProperty('--side-w', '286px');
+    localStorage.removeItem(KEY);
   });
 })();
 </script>

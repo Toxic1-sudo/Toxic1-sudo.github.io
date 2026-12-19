@@ -1,7 +1,7 @@
 ---
 title: "[SWPUCTF 2025 秋季新生赛] Punishing：爆破 JWT 密钥伪造 admin，再用 .htaccess 拿 flag"
 date: 2026-12-10 14:31:00 +0800
-categories: [CTF]
+categories: [CTF竞赛]
 tags: [JWT, 密钥爆破, 文件上传, .htaccess, auto_prepend_file, SWPUCTF]
 ---
 

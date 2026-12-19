@@ -1,7 +1,7 @@
 ---
 title: "[ZJCTF 2019] NiZhuanSiWei：data:// 过第一关，php://filter 读源码 + 反序列化 __toString"
 date: 2026-12-10 14:31:38 +0800
-categories: [CTF]
+categories: [CTF竞赛]
 tags: [PHP伪协议, data://, php://filter, 反序列化, __toString, ZJCTF]
 ---
 

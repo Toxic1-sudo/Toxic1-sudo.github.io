@@ -1,7 +1,7 @@
 ---
 title: "PHP 数组完全指南：索引 / 关联数组、增删改查、foreach 遍历与 ?? / ?: 空值运算符"
 date: 2026-12-17 14:24:00 +0800
-categories: [Web]
+categories: [学习资料]
 tags: [PHP, 数组, foreach, 运算符, CTF, Web, 学习资料]
 ---
 

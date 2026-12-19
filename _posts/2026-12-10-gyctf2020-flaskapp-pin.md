@@ -1,7 +1,7 @@
 ---
 title: "[GYCTF2020] FlaskApp：SSTI 读源码 + PIN 码计算进调试控制台"
 date: 2026-12-10 14:39:00 +0800
-categories: [CTF]
+categories: [CTF竞赛]
 tags: [SSTI, Flask, PIN码, Werkzeug, 调试控制台, GYCTF]
 ---
 {% raw %}

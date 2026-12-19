@@ -1,7 +1,7 @@
 ---
 title: "[ISITDTU 2019] EasyPHP：正则封死字符 + count_chars 限 13 种，用异或构造无字母数字 RCE"
 date: 2026-12-10 14:31:37 +0800
-categories: [CTF]
+categories: [CTF竞赛]
 tags: [无字母数字RCE, 异或, count_chars, eval, disable_functions, ISITDTU]
 ---
 

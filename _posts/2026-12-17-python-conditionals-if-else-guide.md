@@ -1,7 +1,7 @@
 ---
 title: "Python 条件判断零基础教程：True/False、比较运算符、if/elif/else 与缩进"
 date: 2026-12-17 18:31:00 +0800
-categories: [Web]
+categories: [学习资料]
 tags: [Python, 条件判断, if-else, 零基础, 学习资料]
 ---
 

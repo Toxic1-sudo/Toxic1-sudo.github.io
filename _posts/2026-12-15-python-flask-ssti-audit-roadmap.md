@@ -1,7 +1,7 @@
 ---
 title: "零基础学习路线：Python → Flask → SSTI → 代码审计（21 阶段完整表 + 过关标准）"
 date: 2026-12-15 12:27:00 +0800
-categories: [Web]
+categories: [学习资料]
 tags: [Python, Flask, SSTI, 代码审计, 学习路线, 零基础, Web安全]
 ---
 {% raw %}

@@ -1,7 +1,7 @@
 ---
 title: "[SWPU 2018] SimplePHP：phar 反序列化 POP 链读源码，flag 藏在注释里"
 date: 2026-12-10 14:31:00 +0800
-categories: [CTF]
+categories: [CTF竞赛]
 tags: [PHP反序列化, phar, POP链, __destruct, __toString, __get, 文件上传, SWPU]
 ---
 

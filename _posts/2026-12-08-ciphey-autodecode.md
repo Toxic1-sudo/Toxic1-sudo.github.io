@@ -1,7 +1,7 @@
 ---
 title: "Ciphey 自动解码速查：不用猜编码，一串乱码丢进去自动试出明文"
 date: 2026-12-08 14:06:00 +0800
-categories: [MISC]
+categories: [工具速查]
 tags: [Ciphey, 自动解码, 工具速查, 知识点]
 ---
 

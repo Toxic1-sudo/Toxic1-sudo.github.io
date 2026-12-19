@@ -1,7 +1,7 @@
 ---
 title: "[SEETF 2023] File Uploader 1：文件名进模板的 SSTI，附全程 500 的排查记录"
 date: 2026-12-10 14:31:00 +0800
-categories: [CTF]
+categories: [CTF竞赛]
 tags: [SSTI, Jinja2, 文件上传, Flask, 文件名注入, waitress, SEETF]
 ---
 {% raw %}

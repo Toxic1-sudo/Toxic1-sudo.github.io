@@ -1,7 +1,7 @@
 ---
 title: "[Spring Recruit] baby php：三关 PHP 弱比较，intval + md5 数组 + 0e 魔术哈希"
 date: 2026-12-10 14:31:00 +0800
-categories: [CTF]
+categories: [CTF竞赛]
 tags: [PHP弱比较, intval, magic hash, md5绕过, 数组绕过, Spring Recruit]
 ---
 

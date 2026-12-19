@@ -1,7 +1,7 @@
 ---
 title: "[NSSRound#30 Duo] hack_the_world!：Flask session 伪造 + SSTI 沙箱逃逸完整复现"
 date: 2026-12-10 14:31:00 +0800
-categories: [CTF]
+categories: [CTF竞赛]
 tags: [SSTI, Flask, session伪造, 沙箱逃逸, Jinja2, 时钟偏移, NSSCTF]
 ---
 {% raw %}

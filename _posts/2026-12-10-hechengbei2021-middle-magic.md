@@ -1,7 +1,7 @@
 ---
 title: "[鹤城杯 2021] Middle magic：preg_replace 换行绕过 + sha1 数组 + json_decode 弱比较"
 date: 2026-12-10 14:32:00 +0800
-categories: [CTF]
+categories: [CTF竞赛]
 tags: [PHP弱比较, preg_replace, sha1绕过, json_decode, 数组绕过, 鹤城杯]
 ---
 

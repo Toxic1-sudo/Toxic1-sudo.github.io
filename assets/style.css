@@ -46,9 +46,24 @@ body {
 /* ---------- 整体布局 ---------- */
 .layout {
   display: grid;
-  grid-template-columns: 286px minmax(0, 1fr);
+  grid-template-columns: var(--side-w, 286px) 6px minmax(0, 1fr);
   min-height: 100vh;
 }
+
+/* 可拖拽分隔条 */
+.side-resizer {
+  background: var(--border);
+  cursor: col-resize;
+  position: relative;
+  transition: background .15s ease;
+}
+.side-resizer::after {
+  content: "";
+  position: absolute;
+  inset: 0 -4px;
+}
+.side-resizer:hover, .side-resizer.dragging { background: var(--accent); }
+body.resizing { cursor: col-resize; user-select: none; }
 
 /* ---------- 左侧目录 ---------- */
 .sidebar {
@@ -159,12 +174,15 @@ body {
   display: block;
   padding: 5px 10px;
   font-size: 13.5px;
+  line-height: 1.45;
   color: var(--text-mid);
   text-decoration: none;
   border-radius: var(--radius);
   overflow: hidden;
   text-overflow: ellipsis;
-  white-space: nowrap;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
 }
 
 .tree li a:hover { background: var(--bg-hover); color: var(--text); }
@@ -346,6 +364,7 @@ body {
 /* ---------- 窄屏 ---------- */
 @media (max-width: 860px) {
   .layout { grid-template-columns: 1fr; }
+  .side-resizer { display: none; }
 
   .sidebar {
     border-right: 0;

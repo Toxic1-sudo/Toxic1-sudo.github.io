@@ -1,7 +1,7 @@
 ---
 title: "Python 循环零基础教程：for / while、range()、累加与 break / continue"
 date: 2026-12-17 19:20:00 +0800
-categories: [Web]
+categories: [学习资料]
 tags: [Python, 循环, for, while, 零基础, 学习资料]
 ---
 

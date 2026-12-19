@@ -1,7 +1,7 @@
 ---
 title: "[陇剑杯 2023] hard_web_2：哥斯拉 webshell 流量分析，AES 解密还原命令与 flag"
 date: 2026-12-09 15:53:00 +0800
-categories: [CTF]
+categories: [CTF竞赛]
 tags: [陇剑杯, 流量分析, 哥斯拉, webshell, AES, CyberChef]
 ---
 

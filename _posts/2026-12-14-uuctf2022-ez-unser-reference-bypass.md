@@ -1,7 +1,7 @@
 ---
 title: "[UUCTF 2022 新生赛] ez_unser：PHP 引用绕过 __wakeup，借 $b=$c 在 __destruct 里复活 eval"
 date: 2026-12-14 09:47:48 +0800
-categories: [CTF]
+categories: [CTF竞赛]
 tags: [PHP反序列化, 引用绕过, __wakeup, __destruct, eval, R:2, UUCTF]
 ---
 {% raw %}

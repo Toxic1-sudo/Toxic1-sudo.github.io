@@ -1,7 +1,7 @@
 ---
 title: "PHP 函数零基础教程：19 节讲透定义调用 / 参数传递 / return / 作用域 / 类型声明 / 内置函数"
 date: 2026-12-18 09:41:00 +0800
-categories: [Web]
+categories: [学习资料]
 tags: [PHP, 函数, 零基础, 参数传递, return, 作用域, 内置函数, 学习资料]
 ---
 

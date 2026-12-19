@@ -1,7 +1,7 @@
 ---
 title: "[NISACTF 2022] babyserialize：__wakeup→__call→__set→__toString→__invoke 五环 POP 链打到 eval"
 date: 2026-12-14 20:50:00 +0800
-categories: [CTF]
+categories: [CTF竞赛]
 tags: [PHP反序列化, POP链, 魔术方法, __invoke, 引用绕过, waf绕过, NISACTF]
 ---
 

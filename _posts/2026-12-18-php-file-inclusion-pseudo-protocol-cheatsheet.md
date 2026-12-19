@@ -1,7 +1,7 @@
 ---
 title: "PHP 文件包含与伪协议速查：php://filter / data:// / phar:// 全对照 + 日志 / session 包含 + 绕过滤"
 date: 2026-12-18 14:53:00 +0800
-categories: [Web]
+categories: [工具速查]
 tags: [PHP, 文件包含, LFI, 伪协议, php://filter, data://, CTF, 速查, 学习资料]
 ---
 

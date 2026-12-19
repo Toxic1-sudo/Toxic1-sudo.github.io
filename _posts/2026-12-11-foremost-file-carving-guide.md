@@ -1,7 +1,7 @@
 ---
 title: "Foremost 文件雕刻完全指南：不靠索引，按签名从原始字节里挖文件"
 date: 2026-12-11 09:28:00 +0800
-categories: [MISC]
+categories: [工具速查]
 tags: [foremost, 文件雕刻, 数据恢复, binwalk, dd, CTF, MISC]
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "鹏城杯 pcb6 夜充：从抓包里抠出 PSK，算一个 CMAC 交差"
 date: 2026-12-06 11:30:00 +0800
-categories: [CTF]
+categories: [CTF竞赛]
 tags: [鹏城杯, MISC, 协议分析, CMAC, 工控安全]
 ---
 {% raw %}

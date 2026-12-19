@@ -1,7 +1,7 @@
 ---
 title: "Python 字符串与编码完全指南：ASCII / Unicode / UTF-8 与 str↔bytes 编解码（含 % 格式化）"
 date: 2026-12-17 16:28:00 +0800
-categories: [Web]
+categories: [学习资料]
 tags: [Python, 编码, UTF-8, str, bytes, CTF, 学习资料]
 ---
 

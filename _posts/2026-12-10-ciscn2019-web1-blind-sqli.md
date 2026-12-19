@@ -1,7 +1,7 @@
 ---
 title: "[CISCN 2019 华北 Day2] Web1：SQL 布尔盲注脚本自动提取 flag"
 date: 2026-12-10 16:30:00 +0800
-categories: [CTF]
+categories: [CTF竞赛]
 tags: [SQL注入, 布尔盲注, WAF绕过, 脚本, CISCN]
 ---
 

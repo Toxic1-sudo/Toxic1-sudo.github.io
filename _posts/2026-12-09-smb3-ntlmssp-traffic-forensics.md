@@ -1,7 +1,7 @@
 ---
 title: "SMB3 加密流量取证：从 NTLM 弱口令到解密 flag（Wireshark + tshark 完整复现）"
 date: 2026-12-09 19:12:00 +0800
-categories: [MISC]
+categories: [CTF竞赛]
 tags: [流量分析, SMB3, NTLM, Wireshark, tshark, 取证WP]
 ---
 

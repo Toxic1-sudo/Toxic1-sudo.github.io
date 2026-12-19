@@ -1,7 +1,7 @@
 ---
 title: "[长城杯 2022] 办公室爱情：Word 隐藏文字 → wbStego → PPT 彩虹七进制"
 date: 2026-12-08 16:37:00 +0800
-categories: [CTF]
+categories: [CTF竞赛]
 tags: [长城杯, MISC, wbStego, PPT隐写, 彩虹密码]
 ---
 

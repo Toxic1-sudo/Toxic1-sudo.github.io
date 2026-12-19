@@ -1,7 +1,7 @@
 ---
 title: "[SUCTF 2019] CheckIn：.user.ini + auto_prepend_file 绕过 <? 过滤，图片马拿 flag"
 date: 2026-12-10 14:31:38 +0800
-categories: [CTF]
+categories: [CTF竞赛]
 tags: [文件上传, .user.ini, auto_prepend_file, 图片马, 蚁剑, SUCTF]
 ---
 

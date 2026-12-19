@@ -1,7 +1,7 @@
 ---
 title: "Python 列表与元组零基础教程：list 增删改查 / 索引切片 / tuple 不可变（2 图）"
 date: 2026-12-17 18:28:00 +0800
-categories: [Web]
+categories: [学习资料]
 tags: [Python, 列表, 元组, list, tuple, 零基础, 学习资料]
 ---
 

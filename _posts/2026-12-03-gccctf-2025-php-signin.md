@@ -1,7 +1,7 @@
 ---
 title: "[GCCCTF 2025] PHP签到：magic hash + HMAC 伪造，key 从 Cookie 来就能自己算"
 date: 2026-12-03 14:17:00 +0800
-categories: [CTF]
+categories: [CTF竞赛]
 tags: [GCCCTF, Web, PHP, magic hash, HMAC, 签名伪造]
 ---
 

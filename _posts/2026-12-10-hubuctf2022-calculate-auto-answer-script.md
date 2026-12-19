@@ -1,7 +1,7 @@
 ---
 title: "[HUBUCTF 2022 新生赛] Calculate：3 秒限时自动答题脚本（Session + eval + 卡时间）"
 date: 2026-12-10 10:56:00 +0800
-categories: [CTF]
+categories: [CTF竞赛]
 tags: [CTF, 脚本, Python, requests, Session, 自动答题, HUBUCTF]
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "PHP 反序列化 16 个魔术方法速查：触发顺序、三个扳机和串接件"
 date: 2026-12-06 18:40:00 +0800
-categories: [Web]
+categories: [工具速查]
 tags: [PHP, 反序列化, 魔术方法, POP链, 知识点]
 ---
 

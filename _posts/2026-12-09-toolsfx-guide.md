@@ -1,7 +1,7 @@
 ---
 title: "ToolsFx 从零上手：Base64 / Hex / 凯撒 / ROT，界面按钮与参数一次讲清"
 date: 2026-12-09 16:56:00 +0800
-categories: [MISC]
+categories: [工具速查]
 tags: [ToolsFx, 编码解码, 古典密码, 工具教程, 知识点]
 ---
 

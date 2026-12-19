@@ -1,7 +1,7 @@
 ---
 title: "ISCTF 王的体检报告：robots.txt 起手，四层门绕进 flag"
 date: 2026-11-21 21:40:00 +0800
-categories: [CTF]
+categories: [CTF竞赛]
 tags: [ISCTF, Web, 信息收集, HTTP]
 ---
 

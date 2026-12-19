@@ -1,7 +1,7 @@
 ---
 title: "[GDOUCTF 2023] 反方向的钟：反序列化 POP 链借 SplFileObject + php://filter 读出 flag"
 date: 2026-12-10 15:57:49 +0800
-categories: [CTF]
+categories: [CTF竞赛]
 tags: [PHP反序列化, POP链, __wakeup, SplFileObject, php://filter, GDOUCTF]
 ---
 

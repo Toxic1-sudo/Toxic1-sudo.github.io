@@ -1,7 +1,7 @@
 ---
 title: "PHP 面向对象基础：类与对象、实例化、三大访问修饰符、继承与 private 属性坑（10 图）"
 date: 2026-12-18 18:00:00 +0800
-categories: [Web]
+categories: [学习资料]
 tags: [PHP, 面向对象, OOP, 继承, 访问修饰符, private, 反序列化, 学习资料]
 ---
 

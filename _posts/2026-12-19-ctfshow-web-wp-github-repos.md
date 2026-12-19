@@ -1,7 +1,7 @@
 ---
 title: "CTFshow Web 题解 GitHub 仓库导航：6 个免注册全文仓库 + VIP 题号覆盖对照"
 date: 2026-12-19 14:45:00 +0800
-categories: [Web]
+categories: [资源导航]
 tags: [CTFshow, Web, 学习资料, GitHub, 题解仓库, 资源导航, 刷题路线]
 ---
 

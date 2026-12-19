@@ -1,7 +1,7 @@
 ---
 title: "Web 安全资源清单：37 个能直接打开的站点和仓库"
 date: 2026-11-21 23:30:00 +0800
-categories: [资源]
+categories: [资源导航]
 tags: [PHP, CTF, 学习路线, 资源整理]
 ---
 

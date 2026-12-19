@@ -1,7 +1,7 @@
 ---
 title: "CTF Misc 文件头速查手册：从 magic number 识别到文件修复"
 date: 2026-12-11 00:01:00 +0800
-categories: [MISC]
+categories: [工具速查]
 tags: [文件头, magic number, 文件修复, binwalk, foremost, PNG, CRC, 伪加密, CTF]
 ---
 

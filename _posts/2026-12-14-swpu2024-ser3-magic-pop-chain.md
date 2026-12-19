@@ -1,7 +1,7 @@
 ---
 title: "[SWPU 2024 新生引导] Ser3：__destruct→__toString→__get→__set→__call 五环魔术方法 POP 链打到 RCE"
 date: 2026-12-14 09:40:37 +0800
-categories: [CTF]
+categories: [CTF竞赛]
 tags: [PHP反序列化, POP链, 魔术方法, __toString, __get, __set, __call, SWPU]
 ---
 

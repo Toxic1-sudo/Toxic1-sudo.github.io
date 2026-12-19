@@ -1,7 +1,7 @@
 ---
 title: "PHP 反序列化 POP 链三层实战：__toString → 二次反序列化 → file_get_contents 读 flag"
 date: 2026-12-15 09:40:00 +0800
-categories: [CTF]
+categories: [CTF竞赛]
 tags: [PHP反序列化, POP链, __toString, 二次反序列化, protected属性, 引用, file_get_contents]
 ---
 
