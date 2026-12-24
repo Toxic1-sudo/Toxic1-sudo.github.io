@@ -1,5 +1,5 @@
 ---
-title: "Laravel 反序列化 POP 链分析：PendingBroadcast::__destruct 到 Faker\Generator::__call 触发 system"
+title: "Laravel 反序列化 POP 链分析：PendingBroadcast::__destruct 到 Faker Generator::__call 触发 system"
 date: 2026-12-23 20:45:00 +0800
 categories: [Web]
 tags: [PHP, Laravel, 反序列化, POP链, __destruct, __call, call_user_func_array, 代码审计, 学习资料]
